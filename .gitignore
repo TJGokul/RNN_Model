@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environments
+tf_env/
+venv/
+env/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Model Files
+*.h5
+*.keras
+*.pth
+*.pt
+
+# Logs
+*.log
+logs/
