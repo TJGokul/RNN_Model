@@ -1,0 +1,32 @@
+{
+  "model_file": "C:\\Users\\gokul\\RNN_Model_Task1_1\\models\\best_rnn_model.keras",
+  "model_type": "LSTM RNN",
+  "scaler_file": "C:\\Users\\gokul\\RNN_Model_Task1_1\\artifacts\\scaler.pkl",
+  "scaler_features": 13,
+  "encoders_file": "C:\\Users\\gokul\\RNN_Model_Task1_1\\artifacts\\encoders.pkl",
+  "encoded_columns": [
+    "State",
+    "District",
+    "Crop_Type"
+  ],
+  "feature_columns_file": "C:\\Users\\gokul\\RNN_Model_Task1_1\\artifacts\\feature_columns.pkl",
+  "total_features": 16,
+  "feature_columns": [
+    "State",
+    "District",
+    "Crop_Type",
+    "Land_Area_Hectare",
+    "Soil_Moisture",
+    "Rainfall_mm",
+    "Temperature_C",
+    "Humidity",
+    "NDVI_Index",
+    "Previous_Yield",
+    "Pest_Attack_Score",
+    "Water_Stress_Index",
+    "Insurance_Coverage",
+    "Historical_Claim_Count",
+    "Risk_Score",
+    "Expected_Yield"
+  ]
+}

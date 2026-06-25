@@ -1,0 +1,21 @@
+=== Classification Report ===
+
+              precision    recall  f1-score   support
+
+No Claim (0)     0.9419    0.9205    0.9310        88
+   Claim (1)     0.5333    0.6154    0.5714        13
+
+    accuracy                         0.8812       101
+   macro avg     0.7376    0.7679    0.7512       101
+weighted avg     0.8893    0.8812    0.8847       101
+
+
+=== Additional Metrics ===
+accuracy: 0.8812
+precision: 0.5333
+recall: 0.6154
+f1_score: 0.5714
+roc_auc: 0.8033
+
+=== Optimal Threshold ===
+Threshold used: 0.4034
